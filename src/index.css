@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+:root {
+  --accent: #4772fa;
+  --accent-hover: #3b63e6;
+  --accent-soft: rgba(71, 114, 250, 0.14);
+  --accent-text: #6288ff;
+
+  --bg-rail: #202022;
+  --bg-sidebar: #19191b;
+  --bg-main: #19191b;
+  --bg-detail: #19191b;
+  --bg-surface: #232326;
+  --bg-surface-hover: #2a2a2e;
+  --bg-elevated: #26262a;
+  --bg-input: #222225;
+  --bg-selected: #2a2a2e;
+
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-strong: rgba(255, 255, 255, 0.14);
+
+  --text-primary: #ececef;
+  --text-secondary: #9a9aa2;
+  --text-muted: #686870;
+
+  --priority-high: #e04f5f;
+  --priority-medium: #f5a623;
+  --priority-low: #4772fa;
+  --priority-none: #66666e;
+
+  --quadrant-green: #20c997;
+}
+
+[data-theme='light'] {
+  --bg-rail: #eceef2;
+  --bg-sidebar: #f7f8fa;
+  --bg-main: #ffffff;
+  --bg-detail: #ffffff;
+  --bg-surface: #f4f5f7;
+  --bg-surface-hover: #eef0f4;
+  --bg-elevated: #ffffff;
+  --bg-input: #f4f5f7;
+  --bg-selected: #edf2ff;
+
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.15);
+
+  --text-primary: #1f2329;
+  --text-secondary: #5c626e;
+  --text-muted: #9398a3;
+  --accent-text: #4772fa;
+}
+
+[data-accent='indigo'] {
+  --accent: #6366f1;
+  --accent-hover: #5254e2;
+  --accent-soft: rgba(99, 102, 241, 0.15);
+  --accent-text: #818cf8;
+}
+
+[data-accent='emerald'] {
+  --accent: #10b981;
+  --accent-hover: #0ea271;
+  --accent-soft: rgba(16, 185, 129, 0.15);
+  --accent-text: #34d399;
+}
+
+[data-accent='amber'] {
+  --accent: #f59e0b;
+  --accent-hover: #d98a06;
+  --accent-soft: rgba(245, 158, 11, 0.15);
+  --accent-text: #fbbf24;
+}
+
+[data-accent='rose'] {
+  --accent: #f43f5e;
+  --accent-hover: #dc2e4d;
+  --accent-soft: rgba(244, 63, 94, 0.15);
+  --accent-text: #fb7185;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+/* Custom sleek TickTick-style thin scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 138, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 128, 138, 0.45);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
